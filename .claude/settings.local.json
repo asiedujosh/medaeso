@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell([System.IO.Directory]::GetDirectories\\(\"d:\\\\projects\\\\medayeso-v1\"\\))",
+      "PowerShell([System.IO.Directory]::GetDirectories\\(\"d:\\\\projects\\\\medayeso-v1\\\\medayaso-api\"\\))",
+      "Bash(Get-ChildItem -Path \"d:\\\\projects\\\\medayeso-v1\\\\MedayeSo\\\\src\" -Recurse -File)",
+      "Bash(Select-Object -ExpandProperty FullName)",
+      "PowerShell(head -50)",
+      "PowerShell(Get-ChildItem -Path \"d:\\\\projects\\\\medayeso-v1\\\\MedayeSo\" -File | Where-Object { $_.Extension -match \"^\\\\.js|\\\\.tsx?$\" })"
+    ]
+  }
+}

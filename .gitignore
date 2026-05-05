@@ -1,0 +1,26 @@
+# --- Backend (Laravel) ---
+medayaso-api/.env
+medayaso-api/vendor/
+medayaso-api/storage/*.key
+medayaso-api/storage/framework/cache/*
+medayaso-api/storage/framework/sessions/*
+medayaso-api/storage/framework/views/*
+medayaso-api/storage/logs/*
+
+# --- Frontend (React Native) ---
+MedayeSo/node_modules/
+MedayeSo/android/app/build/
+MedayeSo/android/.gradle/
+MedayeSo/ios/build/
+MedayeSo/android/*.keystore
+
+
+# Ignore Android build artifacts
+**/android/app/.cxx/
+**/android/app/build/
+**/android/.gradle/
+**/build/
+
+# --- General ---
+.DS_Store
+.env

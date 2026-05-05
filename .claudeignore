@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Mobile Build Folders (Very Heavy)
+mobile/ios/
+mobile/android/
+mobile/build/
+.expo/
+
+# Backend Logs & Cache
+api/storage/logs/
+api/storage/framework/
+api/vendor/
+.env
+.env.*
+
+# Version Control
+.git/
+.svn/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
